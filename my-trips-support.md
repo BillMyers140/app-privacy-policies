@@ -3,6 +3,14 @@
 
 Welcome to the support page for My Trips – Travel Tracker, an iPhone and iPad application for managing travel budgets and expenses.
 
+### Visit Our New Website
+
+Discover My Retirement Life, featuring a comprehensive illustrated instructional guide for My Trips, application information and additional support resources.
+
+[Visit My Trips on My Retirement Life](https://myretirementlifetools.com/my-trips.html)
+
+*Enjoy your retirement. Simplify the details.*
+
 ### Getting Started
 
 My Trips allows you to create trips, establish budgets, record expenses, and review spending reports.
